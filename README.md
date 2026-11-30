@@ -9,7 +9,6 @@ mix-ups, chasing for results, billing errors and no audit trail.
 - Mapped the current process and found 7 problems
 - Designed the future process with a LIMS
 - Wrote 13 requirements, 9 user stories and 12 UAT test cases
-- Mapped the design to 21 CFR Part 11 data-integrity rules
 
 ## Before and after
 (current-state image)
